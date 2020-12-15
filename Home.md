@@ -1,7 +1,7 @@
 # Software de Cadastro de Intes
 
 
-# Tela início
+## Tela início
 **Na tela de início teremos os seguintes menus(links) de acesso:**
 * Início
 Este link leva o usuário para a tela inicial do sistema.
